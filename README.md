@@ -5,7 +5,8 @@ and expose the Blobcache HTTP API.
 This means that the source files for the app can be served from a Volume (which may even be on another node).
 It can also serve files from the local filesystem, which is useful for development.
 
-It uses the environment variables `BLOBCACHE_API` and `BLOBCACHE_NS_ROOT` to set the relevant context.
+It uses the environment variables `BLOBCACHE_API` and `BLOBCACHE_NS_ROOT`.
+See the [Blobcache repo](https://github.com/blobcache/blobcache) 
 
 ## Examples
 
